@@ -62,7 +62,7 @@ public:
    * Contiguous storage: do not add/remove entities while iterating it (see
    * EntitySet).
    */
-  pke::ecs::EntitySet entities;
+  pke::ecs::EntitySet entities = {};
 };
 } // namespace ecs
 } // namespace pke
